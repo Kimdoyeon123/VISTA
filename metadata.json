@@ -1,0 +1,5 @@
+{
+  "name": "Copy of VISTA Prompt Enhancer",
+  "description": "An application that takes a user's video idea and generates two types of prompts using the VISTA methodology: a direct prompt and an enhanced, detailed VISTA prompt for advanced text-to-video models.",
+  "requestFramePermissions": []
+}
